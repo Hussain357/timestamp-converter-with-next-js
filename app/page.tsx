@@ -269,8 +269,8 @@ export default function TimestampConverter() {
             </div>
           </Card>
         </div>
-
         {/* Country Comparison Section */}
+
         <div className="grid md:grid-cols-2 gap-6">
           {/* Country 1 */}
           <Card className="bg-slate p-6 border-1 mt-6">
